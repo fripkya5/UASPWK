@@ -50,7 +50,6 @@
                 <a href="logout.php" class="btn btn-outline-light btn-sm mt-md-auto">Logout</a>
             </div>
 
-            <!-- Isi halaman -->
             <div class="col-md-9 col-lg-10 p-3 p-md-5">
                 <h4 class="fw-semibold mb-4">Dashboard</h4>
 
